@@ -1,0 +1,285 @@
+/* Réinitialisation et styles globaux */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: rgb(252, 149, 46);
+  --secondary-color: rgb(26, 176, 151);
+  --light-bg: #f4f4f4;
+  --dark-bg: #333;
+  --light-text: #333;
+  --dark-text: #f4f4f4;
+  --section-bg-light: rgba(84, 87, 85, 0.1);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  line-height: 1.6;
+  color: var(--light-text);
+  background-color: #fff;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* En-tête et barre de navigation */
+header {
+  background-color: black;
+  color: white;
+  padding: 15px 30px; /* padding ajusté */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  /* --- Navbar figée --- */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: padding 0.3s;
+}
+
+#page_principale h4 {
+  margin: 0; /* enlever marges par défaut */
+}
+
+.prenom {
+  color: var(--primary-color);
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+}
+
+.menu li a:hover {
+  background-color: var(--primary-color);
+}
+
+/* Sections générales */
+section, footer {
+  padding: 40px 20px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Section Acceuil */
+#acceuil {
+  display: flex;
+  justify-content: space-around; /* meilleur espacement */
+  align-items: center;
+  padding: 70px 50px; /* plus de padding */
+  text-align: left;
+}
+
+.description {
+  flex: 1;
+  padding-right: 40px; /* plus de padding */
+}
+
+.image1 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px; /* coins arrondis */
+}
+
+p {
+  font-size: 18px; /* taille de police corrigée */
+}
+
+/* Section Apropos */
+#apropos {
+  background-color: var(--section-bg-light);
+  padding: 50px 20px;
+}
+
+.about_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px; /* espace entre texte et image */
+  padding: 0 50px; /* padding corrigé */
+}
+
+.about_text {
+  flex: 1;
+  max-width: 600px; /* largeur max pour lisibilité */
+}
+
+.image2 img {
+  border-radius: 50%;
+  object-fit: cover; /* assure que l'image ne se déforme pas */
+}
+
+/* Section Projets */
+#projets {
+  padding: 50px 20px;
+}
+
+.projet_list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* retour à la ligne sur petits écrans */
+  padding: 20px;
+}
+
+.projet_1 {
+  background-color: var(--secondary-color);
+  color: white;
+  border: 1px solid #ddd; /* PX corrigé */
+  border-radius: 8px; /* plus arrondi */
+  padding: 20px;
+  width: 300px; /* largeur fixe */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projet_1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Section Compétences */
+#competence {
+  background-color: var(--secondary-color);
+  padding: 50px 20px;
+}
+
+.competence_container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap; /* retour à la ligne */
+  padding: 20px;
+}
+
+.competence_1 {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px; /* largeur max */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.competence_1 label {
+  display: block;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+/* Section Contact */
+#contact {
+  background-color: var(--section-bg-light);
+  padding: 50px 20px;
+}
+
+.contacte {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* réduit */
+  padding: 20px;
+}
+
+.contact_form input, .contact_form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Pied de page */
+footer {
+  padding: 20px;
+  background-color: #222;
+  color: white;
+}
+
+.droit {
+  display: flex;
+  justify-content: space-around; /* meilleur espacement */
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Classes utilitaires */
+.suces { /* orthographe corrigée */
+  color: green;
+  font-weight: bold;
+}
+
+.submit_btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px; /* plus de padding */
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.submit_btn:hover {
+    background-color: #e68a00; /* couleur plus foncée au survol */
+    transform: scale(1.05);
+}
+
+.progress-container {
+  background: #e0e0e0;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #28c72d;
+  border-radius: 10px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .menu {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .menu li {
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    #acceuil, .about_content, .contacte, .droit {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about_text, .description {
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    .image2 img {
+        margin: 20px 0 0 0; /* marge corrigée */
+    }
+}
